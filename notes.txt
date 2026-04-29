@@ -1,1 +1,2 @@
 These are my notes for Git assignment.
+Added more notes about Git commands.
